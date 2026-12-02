@@ -1,0 +1,32 @@
+body {
+   font-family:Arial;
+   text-align:center;
+   }
+   
+.img:hover {
+   transform:scale(1.1);
+   }
+   
+   h1 {
+   color:darkblue;
+   }
+ .img gallery {
+ padding:10px;
+ margin :10px;
+ }
+ button {
+  background-color:blue;
+  cursor:pointer;
+  color:white;
+  }
+div {
+  padding:5px;
+  display:inline-block;
+  grid-template-columns:(3,r);
+}
+img {
+width:100px
+height:100px;
+}
+ 
+   

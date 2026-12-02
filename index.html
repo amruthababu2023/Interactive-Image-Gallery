@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="gallery">
+<h1>Image Gallery</h1>
+<img src="/home/user/Desktop/Image Gallery/img1.png" onclick="showImage(0)">
+<img src="/home/user/Desktop/Image Gallery/img2.png" onclick="showImage(1)">
+<img src="/home/user/Desktop/Image Gallery/img3.png" onclick="showImage(2)">
+<img src="/home/user/Desktop/Image Gallery/img4.png" onclick="showImage(3)">
+</div>
+<div class="slideshow">
+<img id="slide" src="/home/user/Desktop/Image Gallery/img1.png">
+<br>
+<button onclcick="next()">Next</button>
+<button onclick="previous()">Previous</button>
+<button onclick="startSlide()">Auto-play</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
